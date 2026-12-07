@@ -3,8 +3,62 @@
     "miniaturas-grec@extensao.local": {
       "updates": [
         {
+          "version": "2.4.6",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.4.6.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "2.4.7",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.4.7.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "2.4.8",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.4.8.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "2.4.9",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.4.9.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "2.5.0",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.5.0.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "2.5.1",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.5.1.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
           "version": "2.5.2",
-          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.5.2",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.5.2.xpi",
           "applications": {
             "gecko": {
               "strict_min_version": "142.0"
