@@ -3,8 +3,8 @@
     "miniaturas-grec@extensao.local": {
       "updates": [
         {
-          "version": "2.4.6",
-          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.4.6.xpi",
+          "version": "2.5.2",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.5.2",
           "applications": {
             "gecko": {
               "strict_min_version": "142.0"
