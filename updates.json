@@ -64,6 +64,24 @@
               "strict_min_version": "142.0"
             }
           }
+        },
+        {
+          "version": "2.5.3",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.5.3.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
+        },
+        {
+          "version": "2.5.4",
+          "update_link": "https://alexlucs.github.io/ThumbsGrec/miniaturas-grec-2.5.4.xpi",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "142.0"
+            }
+          }
         }
       ]
     }
